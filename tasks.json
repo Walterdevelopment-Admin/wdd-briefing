@@ -569,6 +569,16 @@
       "start": "2026-11-27",
       "end": "2026-12-01",
       "done": false
+    },
+    {
+      "id": "t1796167101060",
+      "title": "Christmas inform",
+      "assignee": "david",
+      "project": "",
+      "assignedBy": "",
+      "start": "2026-12-02",
+      "end": "2026-12-03",
+      "done": false
     }
   ],
   "projects": {
